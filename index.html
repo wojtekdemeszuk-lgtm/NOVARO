@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NOVARO — odkryj produkt, który ułatwia codzienność.">
+  <title>NOVARO — odkryj coś wyjątkowego</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">WITAJ W NOVARO <span>•</span> NOWA MARKA, NOWE MOŻLIWOŚCI</div>
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="NOVARO — strona główna">NOVA<span>RO</span><i>.</i></a>
+    <nav aria-label="Menu główne">
+      <a href="#produkt">Produkt</a>
+      <a href="#korzysci">Dlaczego my?</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="cart-button" id="cartOpen" aria-label="Otwórz koszyk">Koszyk <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> POZNAJ NOVARO</p>
+        <h1>Jedna rzecz.<br><em>Nowe możliwości.</em></h1>
+        <p class="hero-text">Odkryj starannie wybrany produkt, który może sprawić, że codzienność stanie się prostsza.</p>
+        <a class="primary-button" href="#produkt">Odkryj produkt <span>↗</span></a>
+        <div class="hero-note"><span>✦</span> Miejsce na Twoje nowe odkrycie</div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <div class="visual-card">
+          <div class="visual-top"><span>NOVARO / 001</span><span>NOWOŚĆ</span></div>
+          <div class="product-placeholder">
+            <div class="placeholder-ring"></div>
+            <div class="placeholder-icon">✳</div>
+            <p>TWÓJ PRODUKT</p>
+            <small>Zdjęcie dodamy po wyborze produktu</small>
+          </div>
+          <div class="visual-bottom"><span>WYBRANE DLA CIEBIE</span><span>01 — 01</span></div>
+        </div>
+        <div class="floating-tag">Mniej szumu.<br><b>Więcej jakości.</b></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" id="korzysci">
+      <div><span>01</span><p>Jeden dopracowany produkt</p></div>
+      <div><span>02</span><p>Przejrzyste informacje</p></div>
+      <div><span>03</span><p>Wsparcie przed zakupem</p></div>
+    </section>
+
+    <section class="product-section" id="produkt">
+      <div class="section-heading">
+        <p class="eyebrow">NASZ WYBÓR</p>
+        <h2>Poznaj swój <em>nowy ulubiony produkt.</em></h2>
+      </div>
+      <div class="product-layout">
+        <div class="product-image">
+          <span class="image-label">NOVARO / 001</span>
+          <div class="product-symbol">✳</div>
+          <p>W TYM MIEJSCU POJAWI SIĘ ZDJĘCIE PRODUKTU</p>
+        </div>
+        <div class="product-info">
+          <p class="eyebrow">POZNAJ NOVARO</p>
+          <h3>Nasz produkt już wkrótce.</h3>
+          <p class="muted">Wybierzemy jeden ciekawy produkt i przygotujemy jego pełną prezentację. Na razie to miejsce jest przykładowe.</p>
+          <div class="price-row"><strong>— zł</strong><span>cena do ustalenia</span></div>
+          <button class="primary-button full" id="addToCart">Dodaj do koszyka <span>＋</span></button>
+          <p class="demo-note">Przycisk demonstracyjny — zamówienia nie są jeszcze obsługiwane.</p>
+          <div class="product-details">
+            <div><span>✓</span> Szczegóły produktu wkrótce</div>
+            <div><span>✓</span> Dostawa — informacje do uzupełnienia</div>
+            <div><span>✓</span> Zwroty — zasady do uzupełnienia</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="brand-section">
+      <p class="eyebrow">NASZA FILOZOFIA</p>
+      <h2>Dobry wybór nie potrzebuje<br><em>setek alternatyw.</em></h2>
+      <p>W NOVARO stawiamy na prostotę. Jeden produkt, jasny przekaz i wygodne zakupy.</p>
+    </section>
+
+    <section class="faq-section" id="faq">
+      <div><p class="eyebrow">MASZ PYTANIA?</p><h2>Najczęstsze <em>pytania.</em></h2></div>
+      <div class="faq-list">
+        <details><summary>Co będzie można kupić w NOVARO?<span>＋</span></summary><p>Pracujemy nad wyborem jednego produktu. Szczegóły pojawią się tutaj po podjęciu decyzji.</p></details>
+        <details><summary>Czy sklep już przyjmuje zamówienia?<span>＋</span></summary><p>Nie. To wstępny projekt strony. Płatności, dostawa i obsługa zamówień nie są jeszcze skonfigurowane.</p></details>
+        <details><summary>Jak skontaktować się ze sklepem?<span>＋</span></summary><p>Dane kontaktowe dodamy przed uruchomieniem prawdziwej sprzedaży.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo footer-logo" href="#">NOVA<span>RO</span><i>.</i></a>
+    <p>Prosty pomysł. Dobre doświadczenie.</p>
+    <small>© <span id="year"></span> NOVARO. Projekt demonstracyjny.</small>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+    <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="cart-heading"><h2 id="cartTitle">Twój koszyk</h2><button id="cartClose" aria-label="Zamknij koszyk">×</button></div>
+      <p id="cartMessage">Twój koszyk jest pusty.</p>
+      <button class="secondary-button" id="continueShopping">Kontynuuj przeglądanie</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
